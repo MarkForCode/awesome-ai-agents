@@ -54,10 +54,6 @@ categories:
         summary: 讓多個扮演不同角色的 Agent 分工合作，例如研究員＋寫手＋審稿員。
         for: 想快速做出多 Agent 協作的人
         added: 2026-11-10
-      - repo: microsoft/autogen
-        summary: 微軟的多 Agent 對話框架，學術界和研究原型常用。
-        for: 研究多 Agent 互動的開發者
-        added: 2026-11-10
       - repo: agno-agi/agno
         summary: 輕量、速度快的 Python Agent 框架，內建記憶、知識庫與多 Agent 團隊。
         for: 想要簡潔 API 的 Python 開發者
@@ -145,6 +141,11 @@ categories:
         for: 同時維護好幾個專案、想讓程式 Agent 平行處理多件事的人
         note: 需要先安裝 herdr，只支援 macOS 與 Linux；同時跑多個 Agent 會比較耗 token
         added: 2026-11-17
+      - repo: krispuckett/rounds
+        summary: 把各個 Claude Code 工作階段產出的畫面、網頁和 push 集中在一張畫布上，可以在畫面上留言，由原本的工作階段接手修改。
+        for: 同時開很多 Claude Code 工作階段、常搞不清楚誰做了什麼的人
+        note: 只支援 Mac，會在 Claude Code 加入 MCP 伺服器、Skill 和 hook
+        added: 2026-11-29
 
   - id: browser
     name: 瀏覽器與電腦操作
@@ -206,6 +207,16 @@ categories:
         for: 想讓 Claude Code、Codex 等 Agent 操作手機或測試自家 App 的人
         note: AGPL-3.0 授權；iPhone 實機需要 Mac、Xcode 與 Apple 開發者憑證；付款按鈕偵測靠文字標籤，只有圖示的按鈕抓不到
         added: 2026-11-17
+      - repo: CodeGeek04/agent-desktop-fleet
+        summary: 在自己電腦上用 microVM 開多台隔離的 Linux 桌面，透過 MCP 讓 Agent 操作，另有網頁主控台可即時觀看和接手。
+        for: 想讓 Agent 平行操作多個桌面、又不想交出自己電腦的人
+        note: 仍在早期開發；需要 Apple silicon Mac 或支援 KVM 的 Linux
+        added: 2026-11-29
+      - repo: machinepulse-ai/karpo-browser
+        summary: 把瀏覽器操作分成兩層：每一步點擊、輸入交給便宜快速的決策模型，你的 Agent 只負責規劃和判斷結果，以 MCP、CLI 或 TypeScript 函式庫使用。
+        for: 嫌瀏覽器 Agent 每一步都叫大模型太慢太貴的開發者
+        note: 決策模型需要另外的 API 金鑰（例如 OpenRouter），或自己架設
+        added: 2026-11-29
 
   - id: mcp
     name: MCP 伺服器與 SDK
@@ -348,6 +359,11 @@ categories:
         for: 想讓團隊和 Agent 在同一個地方協作、又想自己掌握伺服器的團隊
         note: AGPL-3.0 授權；需要自備模型 API 金鑰；瀏覽器、手機與桌面 App 等功能仍在 beta
         added: 2026-11-13
+      - repo: duzhenxun/pop-agent
+        summary: 給 Claude Code、Codex、OpenCode 等現有程式 Agent 的本機網頁介面，看得到思考過程、工具呼叫、改動檔案和花費，還能中途插話、排程任務。
+        for: 想用圖形介面管理多個程式 Agent 工作階段的人
+        note: 語音、操作電腦等部分功能限 macOS
+        added: 2026-11-29
 
   - id: research
     name: 研究與通用 Agent
@@ -365,11 +381,16 @@ categories:
         summary: 給 AI Agent 用的安全沙盒執行環境，可部署在 Kubernetes 上。
         for: 需要讓 Agent 安全執行程式碼的團隊
         added: 2026-11-10
-      - repo: pmndrs/pine
+      - repo: pmndre/pine
         summary: 以事件驅動的終端機 Agent，除了聊天和寫程式，還能訂閱資料夾、網頁、webhook、MQTT 等事件來源，事件發生時自動醒來處理；設定都由主 Agent 透過對話建立。
         for: 想讓 Agent 在背景盯著檔案、網站或裝置並自動反應的人
         note: 支援 macOS 與 Linux，Windows 需透過 Docker；電腦操作功能只支援 macOS
         added: 2026-11-16
+      - repo: SamuelZ12/research-sources
+        summary: 命令列工具加 Skill，讓 Agent 讀取一般網路搜尋抓不太到的 X、Reddit、Hacker News、YouTube、App Store 等內容，每次輸出統一格式的 JSON。
+        for: 常叫 Agent 查社群討論、使用者評論的人
+        note: X 搜尋和 Reddit 搜尋會用你自己的帳號登入狀態，平台可能限制自動存取，量要控制
+        added: 2026-11-29
 
   - id: lists
     name: 外掛、技能與其他清單
@@ -420,7 +441,7 @@ categories:
         for: 想用 Agent 做網頁遊戲原型、但沒有遊戲開發經驗的人
         note: AGPL-3.0 授權；搭配 Tripo、即夢等素材生成服務效果較好，這些服務可能要付費；README 以簡體中文為主
         added: 2026-11-15
-      - repo: erkamyaman/unslopovich
+      - repo: erkamyaman/unslop-anything
         summary: 檢查 App 和網站介面的 Agent Skill 加靜態偵測工具，找出「一看就是 AI 做的」設計和常見使用痛點，可以只出診斷報告，也可以直接修改。
         for: 用 AI 寫前端、覺得成品長得都一樣或不好用的開發者
         note: 只讀程式碼與畫面，不會實際測效能或修 bug
