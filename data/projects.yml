@@ -87,6 +87,11 @@ categories:
         summary: 前身是 MemGPT，打造有長期記憶、會隨使用持續學習的 Agent。
         for: 需要 Agent 記住使用者的應用
         added: 2026-11-10
+      - repo: andylizf/open-daytona
+        summary: 在一般 Slurm 叢集作業裡跑 Agent 強化學習用的隔離沙箱，不需要 root 也不需要 Docker，並提供與官方 daytona Python SDK 相容的 API。
+        for: 在學校或研究機構的 Slurm 叢集上訓練 Agent、想自架沙箱取代雲端服務的研究者
+        note: 需要節點開啟非特權 user namespace；與 Daytona 公司無關
+        added: 2026-12-04
 
   - id: coding
     name: 程式開發 Agent
@@ -145,6 +150,11 @@ categories:
         for: 同時維護好幾個專案、想讓程式 Agent 平行處理多件事的人
         note: 需要先安裝 herdr，只支援 macOS 與 Linux；同時跑多個 Agent 會比較耗 token
         added: 2026-11-17
+      - repo: finiteloop/truss
+        summary: 假設程式碼都由 Agent 撰寫而設計的程式語言，每個實作都要附上證明，由編譯器驗證它確實符合合約規定的行為。
+        for: 關心形式化驗證、想看「給 Agent 用的程式語言」可能長什麼樣子的人
+        note: 作者明說只是原型，用來引發討論，還不適合拿來寫正式專案
+        added: 2026-12-04
 
   - id: browser
     name: 瀏覽器與電腦操作
@@ -261,6 +271,11 @@ categories:
         for: 想用 AI 輔助設計 PCB 的硬體開發者與創客
         note: 需要 KiCad 10；Windows 測試最完整，macOS 和 Linux 安裝方式較新
         added: 2026-11-16
+      - repo: wrong-nebula/forma
+        summary: 用純 Rust 寫成、只有幾 MB 的無頭 3D 建模引擎，Agent 用一套管線式語法描述形狀和布林運算，就能輸出 GLB、STL、STEP 模型和預覽圖，附 CLI、WASM 和 MCP server。
+        for: 想讓 Agent 做 3D 模型或零件、又不想在伺服器上裝整套 Blender 的開發者
+        note: GPL-3.0 授權；2026 年 12 月才開源，版本還在 0.x，部分布林與倒角操作仍有已知問題
+        added: 2026-12-04
 
   - id: memory
     name: 記憶與上下文
@@ -274,7 +289,7 @@ categories:
         summary: 自動記錄 Agent 每次工作的內容並壓縮，下次開新對話時帶回相關記憶。
         for: 覺得 Claude Code 每次都「失憶」的人
         added: 2026-11-10
-      - repo: vectorize-io/hindsight
+      - repo: hindsightai/hindsight
         summary: 會從經驗中學習的 Agent 記憶系統。
         for: 研究長期記憶的開發者
         added: 2026-11-10
@@ -365,7 +380,7 @@ categories:
         summary: 給 AI Agent 用的安全沙盒執行環境，可部署在 Kubernetes 上。
         for: 需要讓 Agent 安全執行程式碼的團隊
         added: 2026-11-10
-      - repo: pmndrs/pine
+      - repo: pmndre/pine
         summary: 以事件驅動的終端機 Agent，除了聊天和寫程式，還能訂閱資料夾、網頁、webhook、MQTT 等事件來源，事件發生時自動醒來處理；設定都由主 Agent 透過對話建立。
         for: 想讓 Agent 在背景盯著檔案、網站或裝置並自動反應的人
         note: 支援 macOS 與 Linux，Windows 需透過 Docker；電腦操作功能只支援 macOS
@@ -420,7 +435,7 @@ categories:
         for: 想用 Agent 做網頁遊戲原型、但沒有遊戲開發經驗的人
         note: AGPL-3.0 授權；搭配 Tripo、即夢等素材生成服務效果較好，這些服務可能要付費；README 以簡體中文為主
         added: 2026-11-15
-      - repo: erkamyaman/unslopovich
+      - repo: erkamyaman/unslop-anything
         summary: 檢查 App 和網站介面的 Agent Skill 加靜態偵測工具，找出「一看就是 AI 做的」設計和常見使用痛點，可以只出診斷報告，也可以直接修改。
         for: 用 AI 寫前端、覺得成品長得都一樣或不好用的開發者
         note: 只讀程式碼與畫面，不會實際測效能或修 bug
@@ -429,3 +444,13 @@ categories:
         summary: 帶 Agent 一步步調快本機 LLM 推論伺服器的 Skill，先算出理論上限，每次只改一個設定並與對照組比較，最後用長 context 測試確認沒有變笨或當掉。
         for: 自己架 vLLM、SGLang、llama.cpp 等推論伺服器、想榨出更多速度的人
         added: 2026-11-17
+      - repo: MitchStares/drawio-design
+        summary: 讓 Agent 畫出可直接在 draw.io 編輯的架構圖、流程圖等圖表的 Skill，內含 52 種圖表類型、品牌配色設定和自動檢查連線的工具。
+        for: 常要畫系統架構或流程圖、希望成品能讓團隊繼續修改的人
+        note: 匯出 PNG、SVG、PDF 需要另外安裝 draw.io 桌面版
+        added: 2026-12-04
+      - repo: JamesDimachkie/make-the-film
+        summary: 引導程式 Agent 從一句描述做出短片的 Skill，規範從構思、試做到檢查成品的流程，畫面和配樂都由 Agent 自己寫程式產生，不用影片框架或範本。
+        for: 想用 Claude Code、Codex 等 Agent 試做動畫短片或動態影像的人
+        note: 算繪較重的畫面可能需要 GPU；成品品質很依賴所用的模型
+        added: 2026-12-04
