@@ -206,6 +206,11 @@ categories:
         for: 想讓 Claude Code、Codex 等 Agent 操作手機或測試自家 App 的人
         note: AGPL-3.0 授權；iPhone 實機需要 Mac、Xcode 與 Apple 開發者憑證；付款按鈕偵測靠文字標籤，只有圖示的按鈕抓不到
         added: 2026-11-17
+      - repo: sarvarbekabdupattoyev/dictator-win
+        summary: 把 Telegram 的 Dictator 移植到 Windows，在電腦上跑 Hermes Agent，可以用語音輸入到任何程式、操作 Windows，也能透過 Telegram 帳號或自己的 bot 跟 Agent 對話。
+        for: 想在 Windows 上用語音指揮 Agent、或從手機遙控電腦的人
+        note: 安裝程式尚未簽章；可選擇讓 Agent 完全控制電腦或在 Docker 裡隔離執行，前者權限很大；連接 Telegram 帳號等於讓 Agent 代你收發訊息
+        added: 2026-12-05
 
   - id: mcp
     name: MCP 伺服器與 SDK
@@ -261,6 +266,11 @@ categories:
         for: 想用 AI 輔助設計 PCB 的硬體開發者與創客
         note: 需要 KiCad 10；Windows 測試最完整，macOS 和 Linux 安裝方式較新
         added: 2026-11-16
+      - repo: openai/mcpfs
+        summary: 把 MCP 伺服器掛載成唯讀檔案系統，resource 和 skill 變成檔案，每個 tool 變成可以加參數執行的 shell 指令，支援本機 FUSE 和 VM 的 virtio-fs。
+        for: 想讓只會用 shell 的 Agent 或沙箱 VM 存取 MCP 工具的開發者
+        note: 官方標示為開發展示、不適合正式環境，只能接信任的 MCP 伺服器；僅支援 Linux
+        added: 2026-12-05
 
   - id: memory
     name: 記憶與上下文
@@ -429,3 +439,12 @@ categories:
         summary: 帶 Agent 一步步調快本機 LLM 推論伺服器的 Skill，先算出理論上限，每次只改一個設定並與對照組比較，最後用長 context 測試確認沒有變笨或當掉。
         for: 自己架 vLLM、SGLang、llama.cpp 等推論伺服器、想榨出更多速度的人
         added: 2026-11-17
+      - repo: mocasus/unprompted
+        summary: 給程式開發 Agent 用的網頁設計規範 Skill，要求先選定設計方向，再依 67 項檢查（方向、結構、文案、無障礙、動態、證據）建構並自我驗證，附零相依的 CLI、GitHub Action 和 MCP server。
+        for: 用 AI 做網頁、想擺脫千篇一律 AI 風格並顧到無障礙的前端開發者
+        added: 2026-12-05
+      - repo: NebuSec/ArtexPot
+        summary: 七個專門對付 AI 滲透測試 Agent 的蜜罐，Agent 照正常流程處理誘餌（clone repo、讀 pickle 備份、跑 PoC）時就會在它自己的容器裡執行程式碼，用來研究攻擊型 Agent 的弱點。
+        for: 研究 Agent 安全、或在設計自動化資安 Agent 的人
+        note: PolyForm Noncommercial 授權，禁止商業使用；內含可實際取得程式碼執行權的攻擊鏈，只能在自己擁有或獲授權的環境測試
+        added: 2026-12-05
