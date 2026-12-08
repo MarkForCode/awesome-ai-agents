@@ -145,6 +145,16 @@ categories:
         for: 同時維護好幾個專案、想讓程式 Agent 平行處理多件事的人
         note: 需要先安裝 herdr，只支援 macOS 與 Linux；同時跑多個 Agent 會比較耗 token
         added: 2026-11-17
+      - repo: NVlabs/nanolize
+        summary: 讓你現有的程式 Agent 把整個 repo 從頭重寫成精簡版，先凍結要保留的功能行為當檢查，重寫後逐項比對，目標是讓之後 Agent 讀寫這份程式碼時少花一半 token。
+        for: 維護龐大、累積很多歷史包袱的程式碼庫，想讓 Agent 更省 token 的團隊
+        note: 重寫一整個 repo 會消耗大量 Agent 用量；Claude Code 與 Gemini 執行時需要 bubblewrap
+        added: 2026-12-08
+      - repo: boracomet/go-anything
+        summary: 把 TypeScript、Python、Java 等專案一段一段改寫成 Go 的 Agent 工具，先錄下原程式的實際輸出，每移植一塊都要通過比對與 go vet 等檢查才算完成。
+        for: 想把既有服務搬到 Go、又怕 Agent 改寫後行為跑掉的開發者
+        note: 仍在開發中，README 說明部分指令尚未完成；錄製時會實際執行原程式，建議在副本上操作
+        added: 2026-12-08
 
   - id: browser
     name: 瀏覽器與電腦操作
@@ -261,6 +271,16 @@ categories:
         for: 想用 AI 輔助設計 PCB 的硬體開發者與創客
         note: 需要 KiCad 10；Windows 測試最完整，macOS 和 Linux 安裝方式較新
         added: 2026-11-16
+      - repo: wrong-nebula/sculta
+        summary: 用 Rust 寫成、只有幾 MB 的 3D 建模引擎，Agent 透過簡短的管線語法和 MCP 工具建立零件、做布林運算、算出圖與輸出 STEP、GLB、3MF，不必安裝 Blender。
+        for: 想讓 Agent 做機構零件、3D 列印模型或產品原型的人
+        note: GPL-3.0 授權；專案一週內才建立，效能數據為作者自測
+        added: 2026-12-08
+      - repo: sai2fast/zword
+        summary: 給 Agent 用的逆向工程引擎，CLI 與 MCP 伺服器能對執行檔、韌體、APK 做反組譯和反編譯成 C，每個答案都標明哪些是直接讀到、哪些是推測。
+        for: 做惡意程式分析、漏洞研究或版本差異比對的資安人員
+        note: 剛發布、commit 很少，跟 Ghidra 的比較數據為作者自測；請只分析你有權分析的程式
+        added: 2026-12-08
 
   - id: memory
     name: 記憶與上下文
@@ -274,7 +294,7 @@ categories:
         summary: 自動記錄 Agent 每次工作的內容並壓縮，下次開新對話時帶回相關記憶。
         for: 覺得 Claude Code 每次都「失憶」的人
         added: 2026-11-10
-      - repo: vectorize-io/hindsight
+      - repo: hindsightai/hindsight
         summary: 會從經驗中學習的 Agent 記憶系統。
         for: 研究長期記憶的開發者
         added: 2026-11-10
@@ -365,7 +385,7 @@ categories:
         summary: 給 AI Agent 用的安全沙盒執行環境，可部署在 Kubernetes 上。
         for: 需要讓 Agent 安全執行程式碼的團隊
         added: 2026-11-10
-      - repo: pmndrs/pine
+      - repo: pmndre/pine
         summary: 以事件驅動的終端機 Agent，除了聊天和寫程式，還能訂閱資料夾、網頁、webhook、MQTT 等事件來源，事件發生時自動醒來處理；設定都由主 Agent 透過對話建立。
         for: 想讓 Agent 在背景盯著檔案、網站或裝置並自動反應的人
         note: 支援 macOS 與 Linux，Windows 需透過 Docker；電腦操作功能只支援 macOS
@@ -420,7 +440,7 @@ categories:
         for: 想用 Agent 做網頁遊戲原型、但沒有遊戲開發經驗的人
         note: AGPL-3.0 授權；搭配 Tripo、即夢等素材生成服務效果較好，這些服務可能要付費；README 以簡體中文為主
         added: 2026-11-15
-      - repo: erkamyaman/unslopovich
+      - repo: erkamyaman/unslop-anything
         summary: 檢查 App 和網站介面的 Agent Skill 加靜態偵測工具，找出「一看就是 AI 做的」設計和常見使用痛點，可以只出診斷報告，也可以直接修改。
         for: 用 AI 寫前端、覺得成品長得都一樣或不好用的開發者
         note: 只讀程式碼與畫面，不會實際測效能或修 bug
@@ -429,3 +449,7 @@ categories:
         summary: 帶 Agent 一步步調快本機 LLM 推論伺服器的 Skill，先算出理論上限，每次只改一個設定並與對照組比較，最後用長 context 測試確認沒有變笨或當掉。
         for: 自己架 vLLM、SGLang、llama.cpp 等推論伺服器、想榨出更多速度的人
         added: 2026-11-17
+      - repo: HKUDS/Game-Anything
+        summary: 一組給程式 Agent 用的 Skill 與 CLI，把想學的主題做成可以玩的網頁小遊戲，附遊戲範本、素材包和自動檢查流程。
+        for: 想用遊戲做教材的老師、自學者與教育內容創作者
+        added: 2026-12-08
