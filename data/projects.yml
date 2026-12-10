@@ -146,6 +146,17 @@ categories:
         note: 需要先安裝 herdr，只支援 macOS 與 Linux；同時跑多個 Agent 會比較耗 token
         added: 2026-11-17
 
+      - repo: sidharthrajaram/walle
+        summary: 清理 Claude Code、Codex 工作時留下的快照、暫存 clone、舊 worktree 等檔案的 macOS 工具，有命令列、選單列小程式和 Skill，可以交給你自己的 Agent 判斷哪些能刪。
+        for: 每天大量使用程式 Agent、硬碟空間常被莫名吃掉的 macOS 使用者
+        note: 只支援 macOS 13 以上；開啟分析功能時，你的 Claude Code 或 Codex 會看到檔案路徑與大小
+        added: 2026-12-07
+      - repo: agnogad/ohmyrust
+        summary: 給程式 Agent 用的 Rust Skill 加一組無相依的 Node.js 腳本，負責檢查工具鏈與 RUSTC_WRAPPER 衝突、建立帶嚴格 lint 設定的新專案，並一次跑完 fmt、clippy、測試等檢查。
+        for: 讓 Agent 寫 Rust、常遇到編譯快取衝突或 target 資料夾暴增的人
+        note: 專案剛推出；Skill 內容大量引用其他第三方工具，需要另外安裝
+        added: 2026-12-07
+
   - id: browser
     name: 瀏覽器與電腦操作
     desc: 讓 Agent 操作網頁、桌面應用程式。
@@ -274,7 +285,7 @@ categories:
         summary: 自動記錄 Agent 每次工作的內容並壓縮，下次開新對話時帶回相關記憶。
         for: 覺得 Claude Code 每次都「失憶」的人
         added: 2026-11-10
-      - repo: vectorize-io/hindsight
+      - repo: hindsightai/hindsight
         summary: 會從經驗中學習的 Agent 記憶系統。
         for: 研究長期記憶的開發者
         added: 2026-11-10
@@ -365,7 +376,7 @@ categories:
         summary: 給 AI Agent 用的安全沙盒執行環境，可部署在 Kubernetes 上。
         for: 需要讓 Agent 安全執行程式碼的團隊
         added: 2026-11-10
-      - repo: pmndrs/pine
+      - repo: pmndre/pine
         summary: 以事件驅動的終端機 Agent，除了聊天和寫程式，還能訂閱資料夾、網頁、webhook、MQTT 等事件來源，事件發生時自動醒來處理；設定都由主 Agent 透過對話建立。
         for: 想讓 Agent 在背景盯著檔案、網站或裝置並自動反應的人
         note: 支援 macOS 與 Linux，Windows 需透過 Docker；電腦操作功能只支援 macOS
@@ -420,7 +431,7 @@ categories:
         for: 想用 Agent 做網頁遊戲原型、但沒有遊戲開發經驗的人
         note: AGPL-3.0 授權；搭配 Tripo、即夢等素材生成服務效果較好，這些服務可能要付費；README 以簡體中文為主
         added: 2026-11-15
-      - repo: erkamyaman/unslopovich
+      - repo: erkamyaman/unslop-anything
         summary: 檢查 App 和網站介面的 Agent Skill 加靜態偵測工具，找出「一看就是 AI 做的」設計和常見使用痛點，可以只出診斷報告，也可以直接修改。
         for: 用 AI 寫前端、覺得成品長得都一樣或不好用的開發者
         note: 只讀程式碼與畫面，不會實際測效能或修 bug
@@ -429,3 +440,13 @@ categories:
         summary: 帶 Agent 一步步調快本機 LLM 推論伺服器的 Skill，先算出理論上限，每次只改一個設定並與對照組比較，最後用長 context 測試確認沒有變笨或當掉。
         for: 自己架 vLLM、SGLang、llama.cpp 等推論伺服器、想榨出更多速度的人
         added: 2026-11-17
+      - repo: DrCintas/quantum-safe
+        summary: 帶 Agent 把既有程式碼庫改用後量子密碼學的 Skill，先用內附掃描器盤點 RSA、ECDH 等用法，依風險排序後逐步改成混合式 ML-KEM、ML-DSA，每一步都跑測試並寫出遷移報告。
+        for: 需要評估或規劃後量子密碼遷移的開發團隊與資安人員
+        note: 密碼學改動風險高，Agent 的修改仍需人工審查；專案剛推出
+        added: 2026-12-07
+      - repo: bmz404/ReelCue
+        summary: 替影片配樂的 Agent Skill：給一段喜歡的參考配樂和自己的影片，Agent 分析兩者後寫作曲腳本，產生新的配樂、對齊動作的音效，並保留原本的對白。
+        for: 自己剪短片、想用 Agent 做配樂和音效的人
+        note: 需要 Python 和 FFmpeg，客戶端需能讀取影片畫面；仍是 beta 版，範例影片不在 MIT 授權範圍內
+        added: 2026-12-07
