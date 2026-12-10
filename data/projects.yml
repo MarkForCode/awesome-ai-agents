@@ -54,10 +54,6 @@ categories:
         summary: 讓多個扮演不同角色的 Agent 分工合作，例如研究員＋寫手＋審稿員。
         for: 想快速做出多 Agent 協作的人
         added: 2026-11-10
-      - repo: microsoft/autogen
-        summary: 微軟的多 Agent 對話框架，學術界和研究原型常用。
-        for: 研究多 Agent 互動的開發者
-        added: 2026-11-10
       - repo: agno-agi/agno
         summary: 輕量、速度快的 Python Agent 框架，內建記憶、知識庫與多 Agent 團隊。
         for: 想要簡潔 API 的 Python 開發者
@@ -261,6 +257,16 @@ categories:
         for: 想用 AI 輔助設計 PCB 的硬體開發者與創客
         note: 需要 KiCad 10；Windows 測試最完整，macOS 和 Linux 安裝方式較新
         added: 2026-11-16
+      - repo: EL4CTEO/rust-blender-mcp
+        summary: 用 Rust 寫的 Blender MCP 伺服器，提供建模、材質、UV、動畫、算圖、匯出等型別明確的工具，每次修改都是一個可復原的交易，失敗會自動回滾並回報場景差異。
+        for: 想讓 Agent 操作 Blender 做 3D 素材或產品圖的人
+        note: 需要 Blender 4.2 以上；預設會限制 Agent 執行的 Python，可用 `--exec off` 完全關閉
+        added: 2026-12-06
+      - repo: ethanplusai/designtaste
+        summary: 精選 270 多個網站設計範例的圖庫，附免登入的遠端 MCP 伺服器，讓程式 Agent 搜尋範例、看截圖，或讀取你挑好的參考清單當作設計方向。
+        for: 用 AI 做網站前端、想給它具體視覺參考而不是形容詞的人
+        note: MCP 伺服器由作者架設的 designtaste.wtf 提供，要自己架需另行部署
+        added: 2026-12-06
 
   - id: memory
     name: 記憶與上下文
@@ -274,7 +280,7 @@ categories:
         summary: 自動記錄 Agent 每次工作的內容並壓縮，下次開新對話時帶回相關記憶。
         for: 覺得 Claude Code 每次都「失憶」的人
         added: 2026-11-10
-      - repo: vectorize-io/hindsight
+      - repo: hindsightai/hindsight
         summary: 會從經驗中學習的 Agent 記憶系統。
         for: 研究長期記憶的開發者
         added: 2026-11-10
@@ -365,7 +371,7 @@ categories:
         summary: 給 AI Agent 用的安全沙盒執行環境，可部署在 Kubernetes 上。
         for: 需要讓 Agent 安全執行程式碼的團隊
         added: 2026-11-10
-      - repo: pmndrs/pine
+      - repo: pmndre/pine
         summary: 以事件驅動的終端機 Agent，除了聊天和寫程式，還能訂閱資料夾、網頁、webhook、MQTT 等事件來源，事件發生時自動醒來處理；設定都由主 Agent 透過對話建立。
         for: 想讓 Agent 在背景盯著檔案、網站或裝置並自動反應的人
         note: 支援 macOS 與 Linux，Windows 需透過 Docker；電腦操作功能只支援 macOS
@@ -420,7 +426,7 @@ categories:
         for: 想用 Agent 做網頁遊戲原型、但沒有遊戲開發經驗的人
         note: AGPL-3.0 授權；搭配 Tripo、即夢等素材生成服務效果較好，這些服務可能要付費；README 以簡體中文為主
         added: 2026-11-15
-      - repo: erkamyaman/unslopovich
+      - repo: erkamyaman/unslop-anything
         summary: 檢查 App 和網站介面的 Agent Skill 加靜態偵測工具，找出「一看就是 AI 做的」設計和常見使用痛點，可以只出診斷報告，也可以直接修改。
         for: 用 AI 寫前端、覺得成品長得都一樣或不好用的開發者
         note: 只讀程式碼與畫面，不會實際測效能或修 bug
@@ -429,3 +435,17 @@ categories:
         summary: 帶 Agent 一步步調快本機 LLM 推論伺服器的 Skill，先算出理論上限，每次只改一個設定並與對照組比較，最後用長 context 測試確認沒有變笨或當掉。
         for: 自己架 vLLM、SGLang、llama.cpp 等推論伺服器、想榨出更多速度的人
         added: 2026-11-17
+      - repo: xikhar/pixelcore
+        summary: 做像素風遊戲、循環動畫、海報和角色的 Agent Skill，附一套無相依的 WebGL2 引擎負責計算光影，再加上規劃、截圖、錄影和檢查用的腳本。
+        for: 想用 Agent 做像素風遊戲畫面或動畫的人
+        note: 剛推出不久，commit 紀錄還很少
+        added: 2026-12-06
+      - repo: zemul/wifi-optimizer
+        summary: 讓 Agent 像網路工程師一樣排查 Wi-Fi 延遲與斷線的 Skill，先在 macOS 或 Windows 上唯讀蒐集資料、分段找原因，改設定前要你同意，改完再用相同指令對照前後結果。
+        for: 遊戲或視訊時常卡頓、不知道路由器頻道該怎麼設的人
+        note: 調整路由器或網卡設定可能短暫斷線，需要 sudo 的步驟建議自己執行
+        added: 2026-12-06
+      - repo: ibelick/skills
+        summary: 一組以介面設計與展示為主的 Agent Skill，包含擷取網站風格、整理 DESIGN.md、檢查無障礙與動畫效能，以及把軟體畫面做成產品影片、裝置外框照片。
+        for: 用 AI 寫前端、也要自己做產品宣傳素材的開發者
+        added: 2026-12-06
