@@ -429,3 +429,8 @@ categories:
         summary: 帶 Agent 一步步調快本機 LLM 推論伺服器的 Skill，先算出理論上限，每次只改一個設定並與對照組比較，最後用長 context 測試確認沒有變笨或當掉。
         for: 自己架 vLLM、SGLang、llama.cpp 等推論伺服器、想榨出更多速度的人
         added: 2026-11-17
+      - repo: healthvietnam/healthvietnam.com
+        summary: 開源多語系健康醫學知識目錄（15 種語言）、5 個可安裝的臨床與營養 Agent Skills（SKILL.md）及免金鑰 Remote MCP 伺服器（37 項無狀態臨床計算工具）。
+        for: 需要實證醫學參考、檢驗數據單位換算或零驗證健康 MCP 工具的開發者與 AI Agent 使用者
+        note: 採用 CC BY 4.0 授權；僅供科普與資訊參考，非醫療診斷用途
+        added: 2026-12-15
