@@ -2,7 +2,7 @@
 
 > 精選 AI Agent、MCP 與相關開源工具，每天更新，附繁體中文導讀。
 
-目前收錄 **87** 個專案 · 數據更新：2026-12-22 · [網站版](https://markforcode.github.io/awesome-ai-agents/) · [RSS](https://markforcode.github.io/awesome-ai-agents/feed.xml)
+目前收錄 **87** 個專案 · 數據更新：2026-12-23 · [網站版](https://markforcode.github.io/awesome-ai-agents/) · [RSS](https://markforcode.github.io/awesome-ai-agents/feed.xml)
 
 每個專案都附「一句話介紹」和「適合誰」。⭐ 星星數、授權與更新狀態每天由 GitHub API 自動同步。
 
@@ -35,7 +35,7 @@
 
 從零開始理解 AI Agent 與 MCP 的課程、教材與指南。
 
-- **[microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners)** · ⭐ 83.8k · Jupyter Notebook · MIT  
+- **[microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners)** · ⭐ 83.9k · Jupyter Notebook · MIT  
   微軟出的 18 堂 AI Agent 入門課，每堂都有講義和可執行的範例程式。  
   👤 **適合**：第一次接觸 Agent、想有系統學起來的開發者
 - **[shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)** · ⭐ 81.9k · Python · MIT  
@@ -44,13 +44,13 @@
 - **[dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)** · ⭐ 81.0k · MDX · MIT · 💤 半年未更新  
   提示工程經典指南，內容已擴充到 context engineering、RAG 與 Agent。  
   👤 **適合**：所有要跟 LLM 打交道的人　⚠️ 2026 年 3 月後就沒有新的 commit，較新的技巧可能還沒收進來
-- **[huggingface/agents-course](https://github.com/huggingface/agents-course)** · ⭐ 36.9k · MDX · Apache-2.0  
+- **[huggingface/agents-course](https://github.com/huggingface/agents-course)** · ⭐ 37.0k · MDX · Apache-2.0  
   Hugging Face 的免費 Agent 課程，涵蓋 smolagents、LangChain、LlamaIndex 等主流工具。  
   👤 **適合**：想邊學邊動手、順便比較不同框架的人
 - **[NirDiamant/GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents)** · ⭐ 25.4k · Jupyter Notebook  
   50 多個 Agent 技巧的教學與實作，從簡單的聊天機器人到複雜的多 Agent 系統都有。  
   👤 **適合**：想找具體範例參考的開發者
-- **[NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production)** · ⭐ 22.1k · Jupyter Notebook  
+- **[NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production)** · ⭐ 22.2k · Jupyter Notebook  
   以程式碼為主的教學，示範 Agent 從原型走到正式上線要處理的部署、監控、安全等問題。  
   👤 **適合**：準備把 Agent 放進正式產品的團隊
 - **[microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners)** · ⭐ 17.9k · Python · MIT  
@@ -69,13 +69,13 @@
 - **[FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT)** · ⭐ 71.8k · Python · MIT · 💤 半年未更新  
   模擬一間軟體公司，讓產品經理、架構師、工程師等 Agent 協作寫出軟體。  
   👤 **適合**：研究多 Agent 角色分工的人　⚠️ 2026 年 1 月後就沒有新的 commit，維護狀況不明，正式專案使用前先評估
-- **[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)** · ⭐ 62.1k · Python · MIT  
+- **[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)** · ⭐ 62.2k · Python · MIT  
   讓多個扮演不同角色的 Agent 分工合作，例如研究員＋寫手＋審稿員。  
   👤 **適合**：想快速做出多 Agent 協作的人
 - **[microsoft/autogen](https://github.com/microsoft/autogen)** · ⭐ 62.0k · Python · CC-BY-4.0 · 🗄️ 已封存  
   微軟的多 Agent 對話框架，學術界和研究原型常用。  
   👤 **適合**：研究多 Agent 互動的開發者
-- **[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)** · ⭐ 46.6k · Python · MIT  
+- **[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)** · ⭐ 46.7k · Python · MIT  
   用「圖」來描述 Agent 流程，能精準控制每一步、支援中斷與恢復。  
   👤 **適合**：流程複雜、需要可靠性的 Agent
 - **[agno-agi/agno](https://github.com/agno-agi/agno)** · ⭐ 43.6k · Python · Apache-2.0  
@@ -103,7 +103,7 @@
 
 在終端機或編輯器裡幫你寫程式的 Agent。
 
-- **[stablyai/orca](https://github.com/stablyai/orca)** · ⭐ 203.0k · TypeScript · MIT  
+- **[stablyai/orca](https://github.com/stablyai/orca)** · ⭐ 205.7k · TypeScript · MIT  
   同時管理一整隊程式 Agent（Claude Code、Codex 等），用你自己的訂閱，支援桌面、手機與遠端執行。  
   👤 **適合**：想讓多個 Agent 平行工作的人
 - **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** · ⭐ 110.2k · TypeScript · Apache-2.0  
@@ -112,7 +112,7 @@
 - **[openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter)** · ⭐ 69.1k · Rust · Apache-2.0  
   老牌開源專案，現在定位為給開源模型（Kimi、GLM 等）用的程式 Agent，以 Rust 改寫。  
   👤 **適合**：想在本機用開源模型寫程式的人
-- **[aaif-goose/goose](https://github.com/aaif-goose/goose)** · ⭐ 58.0k · Rust · Apache-2.0  
+- **[aaif-goose/goose](https://github.com/aaif-goose/goose)** · ⭐ 58.1k · Rust · Apache-2.0  
   可擴充的開源 Agent，不只建議程式碼，還能安裝套件、執行、測試，支援任何 LLM 與 MCP。  
   👤 **適合**：想要不綁定模型廠商的程式 Agent
 - **[Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)** · ⭐ 41.4k · TypeScript  
@@ -130,7 +130,7 @@
 - **[alexeyw/lot-map](https://github.com/alexeyw/lot-map)** · ⭐ 1.3k · TypeScript · MIT  
   Claude Code 外掛，在對話旁開一個即時地圖，工具呼叫、模型請求、hook、技能和子 Agent 執行時會亮起對應的站點，也顯示 context 用量與錯誤。  
   👤 **適合**：想一眼看懂 Claude Code 正在做什麼、卡在哪裡的人　⚠️ 作者在 macOS 上開發測試；終端機版需要至少 144 欄寬
-- **[devvmhq/devvm](https://github.com/devvmhq/devvm)** · ⭐ 933 · Go · MIT  
+- **[devvmhq/devvm](https://github.com/devvmhq/devvm)** · ⭐ 936 · Go · MIT  
   每個專案資料夾開一台獨立的 Lima 虛擬機，自動偵測需要的工具鏈，讓 Claude Code、Codex 等 Agent 在裡面工作，預設只能連到允許的網域。  
   👤 **適合**：想讓程式 Agent 放手做事、又不想讓它碰到本機的人　⚠️ 支援 macOS 13 以上與 Linux；作者提醒沙盒無法堵住所有漏洞，使用前先看安全說明
 - **[leostera/git-twig](https://github.com/leostera/git-twig)** · ⭐ 458 · Rust · MIT  
@@ -149,13 +149,13 @@
 - **[browser-use/browser-use](https://github.com/browser-use/browser-use)** · ⭐ 124.1k · Python · MIT  
   讓 AI 操作瀏覽器的 Python 函式庫，能點擊、填表、跨網頁完成任務。  
   👤 **適合**：想自動化網頁操作的開發者
-- **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · ⭐ 64.0k · TypeScript · BSD-3-Clause  
+- **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · ⭐ 64.1k · TypeScript · BSD-3-Clause  
   Chrome 官方 DevTools MCP，讓程式 Agent 能看 console、網路請求、效能數據來除錯。  
   👤 **適合**：前端開發者
-- **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** · ⭐ 41.3k · TypeScript · Apache-2.0  
+- **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** · ⭐ 41.4k · TypeScript · Apache-2.0  
   微軟官方 Playwright MCP server，讓 Agent 透過結構化的頁面資訊操作瀏覽器。  
   👤 **適合**：想讓 Claude、Cursor 等工具操作網頁的人
-- **[trycua/cua](https://github.com/trycua/cua)** · ⭐ 36.7k · Rust · MIT  
+- **[trycua/cua](https://github.com/trycua/cua)** · ⭐ 36.8k · Rust · MIT  
   電腦操作（computer-use）Agent 的基礎設施，提供跨作業系統沙盒、驅動程式和評測基準。  
   👤 **適合**：開發或訓練桌面操作 Agent 的人
 - **[Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)** · ⭐ 23.7k · Python · AGPL-3.0  
@@ -167,13 +167,13 @@
 - **[DIYgod/pinky](https://github.com/DIYgod/pinky)** · ⭐ 3.6k · Go · Apache-2.0  
   透過 MCP 讓 Agent 操作真實的 iPhone 或 Android 手機，付款等高風險步驟要你在電腦上按允許才會執行，並保留每一步的截圖與錄影。  
   👤 **適合**：想讓 Agent 代操手機 App、又要保留控制權的人　⚠️ 仍在 pre-alpha 階段
-- **[vostride/agent-qa](https://github.com/vostride/agent-qa)** · ⭐ 844 · TypeScript  
+- **[vostride/agent-qa](https://github.com/vostride/agent-qa)** · ⭐ 845 · TypeScript  
   用自然語言描述使用流程，由 Agent 在網頁、Android 或 iOS 上實際操作測試，失敗時留下對應步驟的截圖；可從 CLI、儀表板或透過 MCP 從程式 Agent 呼叫，並把測試中學到的經驗存成 repo 裡可審查的檔案。  
   👤 **適合**：想讓程式 Agent 跑端對端測試的開發者與 QA 工程師　⚠️ FSL-1.1-ALv2 授權（原始碼公開，兩年後轉為 Apache-2.0，期間限制競爭用途），不是 OSI 認可的開源授權；需要 Node.js 24 以上，模型費用另計
-- **[lxe/phoneuse](https://github.com/lxe/phoneuse)** · ⭐ 752 · Python · MIT  
+- **[lxe/phoneuse](https://github.com/lxe/phoneuse)** · ⭐ 753 · Python · MIT  
   不越獄、不接線，用 AirPlay 把 iPhone 畫面鏡像到電腦，再讓電腦假裝成藍牙滑鼠鍵盤來操作，你或 Claude Code 等 Agent 都能點擊、輸入。  
   👤 **適合**：想讓 Agent 操作 iPhone、又不想在手機上裝特殊工具的人　⚠️ 仍是 alpha；以 Linux 為主，Mac 版需另購一塊 LilyGO T-Display 開發板當橋接器，Windows 要從原始碼安裝；手機和電腦須在同一個 Wi-Fi
-- **[hridaya423/phonedriver](https://github.com/hridaya423/phonedriver)** · ⭐ 500 · Rust · AGPL-3.0  
+- **[hridaya423/phonedriver](https://github.com/hridaya423/phonedriver)** · ⭐ 501 · Rust · AGPL-3.0  
   MCP 伺服器與 CLI，把 Android 或 iOS 畫面轉成編號清單讓 Agent 點選操作，遇到付款、刪除帳號等按鈕會先暫停問你。  
   👤 **適合**：想讓 Claude Code、Codex 等 Agent 操作手機或測試自家 App 的人　⚠️ AGPL-3.0 授權；iPhone 實機需要 Mac、Xcode 與 Apple 開發者憑證；付款按鈕偵測靠文字標籤，只有圖示的按鈕抓不到
 - **[paul-nameless/agweb](https://github.com/paul-nameless/agweb)** · ⭐ 321 · Swift · MIT  
@@ -195,7 +195,7 @@
 - **[upstash/context7](https://github.com/upstash/context7)** · ⭐ 66.8k · TypeScript · MIT  
   即時提供最新版函式庫文件給 Agent，減少 AI 寫出舊版或不存在的 API。  
   👤 **適合**：所有用 AI 寫程式的人
-- **[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** · ⭐ 40.6k · Python · GPL-3.0  
+- **[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** · ⭐ 40.8k · Python · GPL-3.0  
   用自然語言操作 Blender 建 3D 模型（社群外掛，非官方）。  
   👤 **適合**：3D 創作者
 - **[DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)** · ⭐ 37.7k · TypeScript · Apache-2.0  
@@ -204,7 +204,7 @@
 - **[github/github-mcp-server](https://github.com/github/github-mcp-server)** · ⭐ 35.5k · Go · MIT  
   GitHub 官方 MCP server，讓 Agent 讀寫 issue、PR、程式碼與 Actions。  
   👤 **適合**：想讓 Agent 幫忙管理 GitHub 的人
-- **[oraios/serena](https://github.com/oraios/serena)** · ⭐ 32.4k · Python  
+- **[oraios/serena](https://github.com/oraios/serena)** · ⭐ 32.5k · Python  
   提供語意層級的程式碼搜尋與編輯，讓 Agent 像用 IDE 一樣理解大型專案。  
   👤 **適合**：在大型程式碼庫裡用 Agent 的人
 - **[ComposioHQ/composio](https://github.com/ComposioHQ/composio)** · ⭐ 31.7k · TypeScript · MIT  
@@ -232,13 +232,13 @@
 
 讓 Agent 記得更多、用更少 token。
 
-- **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** · ⭐ 123.8k · TypeScript · Apache-2.0  
+- **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** · ⭐ 123.9k · TypeScript · Apache-2.0  
   自動記錄 Agent 每次工作的內容並壓縮，下次開新對話時帶回相關記憶。  
   👤 **適合**：覺得 Claude Code 每次都「失憶」的人
-- **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** · ⭐ 82.4k · Python · Apache-2.0  
+- **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** · ⭐ 82.5k · Python · Apache-2.0  
   在工具輸出、日誌、檔案送進 LLM 前先壓縮，有函式庫、代理伺服器和 MCP 三種用法。  
   👤 **適合**：想省 token 費用的人
-- **[mem0ai/mem0](https://github.com/mem0ai/mem0)** · ⭐ 70.8k · Python · Apache-2.0  
+- **[mem0ai/mem0](https://github.com/mem0ai/mem0)** · ⭐ 70.9k · Python · Apache-2.0  
   Agent 的記憶層，自動記住使用者偏好與對話重點，可直接嵌入現有應用。  
   👤 **適合**：做個人化助理或客服的人
 - **[vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)** · ⭐ 64.2k · Python · MIT  
@@ -247,7 +247,7 @@
 - **[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)** · ⭐ 41.4k · Python · MIT  
   不用向量資料庫的 RAG，把文件建成目錄樹，讓 LLM 像人一樣翻目錄找答案。  
   👤 **適合**：處理長篇報告、財報、法規文件的人
-- **[gogoymh/auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp)** · ⭐ 659 · Python · Apache-2.0  
+- **[gogoymh/auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp)** · ⭐ 661 · Python · Apache-2.0  
   把 NVIDIA Auto Ontology 的語意層包成 MCP 伺服器，由你的 Agent 建立資料庫的業務詞彙並寫出經過檢查的唯讀 SQL，也能當個人知識庫用。  
   👤 **適合**：想用自然語言查公司資料庫，或想建立可查詢個人知識庫的人
 
@@ -257,10 +257,10 @@
 
 把網頁變成 Agent 讀得懂的資料。
 
-- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · ⭐ 222.8k · TypeScript · AGPL-3.0  
+- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · ⭐ 223.2k · TypeScript · AGPL-3.0  
   把整個網站爬下來轉成乾淨的 Markdown 或結構化資料，專為 LLM 設計。  
   👤 **適合**：需要餵網頁資料給 AI 的人　⚠️ AGPL-3.0 授權，也有付費雲端版
-- **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)** · ⭐ 110.2k · Python · BSD-3-Clause  
+- **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)** · ⭐ 110.3k · Python · BSD-3-Clause  
   Python 爬蟲框架，從單一請求到大規模爬取都能處理，網站結構改變時能自動調整。  
   👤 **適合**：需要穩定爬蟲的 Python 開發者　⚠️ 請遵守目標網站的使用條款
 - **[unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)** · ⭐ 89.3k · Python · Apache-2.0  
@@ -273,13 +273,13 @@
 
 不太寫程式也能打造 Agent，或自架 AI 介面。
 
-- **[n8n-io/n8n](https://github.com/n8n-io/n8n)** · ⭐ 214.9k · TypeScript  
+- **[n8n-io/n8n](https://github.com/n8n-io/n8n)** · ⭐ 215.0k · TypeScript  
   視覺化工作流程自動化平台，內建 AI 節點，有 400 多種整合，可以自架。  
   👤 **適合**：想把 AI 接進日常工作流程的人　⚠️ fair-code 授權，不是完全的開源授權
-- **[langgenius/dify](https://github.com/langgenius/dify)** · ⭐ 163.5k · Python  
+- **[langgenius/dify](https://github.com/langgenius/dify)** · ⭐ 163.6k · Python  
   拖拉式打造 Agent 流程和 RAG 知識庫的平台，可自架或用雲端版。  
   👤 **適合**：想快速做出企業內部 AI 應用的團隊
-- **[open-webui/open-webui](https://github.com/open-webui/open-webui)** · ⭐ 161.7k · Svelte  
+- **[open-webui/open-webui](https://github.com/open-webui/open-webui)** · ⭐ 161.8k · Svelte  
   最受歡迎的自架 AI 聊天介面，支援 Ollama 本地模型和 OpenAI 相容 API。  
   👤 **適合**：想在本機或公司內部架 ChatGPT 的人
 - **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)** · ⭐ 95.8k · Go · Apache-2.0  
@@ -288,10 +288,10 @@
 - **[Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)** · ⭐ 69.5k · JavaScript · MIT  
   本機優先的全功能 AI 應用，可以跟文件對話、執行 Agent，不必把資料交給雲端。  
   👤 **適合**：重視隱私的個人與小團隊
-- **[LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)** · ⭐ 48.4k · TypeScript · MIT  
+- **[LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)** · ⭐ 48.5k · TypeScript · MIT  
   功能完整的開源 ChatGPT 替代介面，一個介面切換多家模型，支援 Agent、MCP 與 Skills。  
   👤 **適合**：想統一管理多家模型的團隊
-- **[activepieces/activepieces](https://github.com/activepieces/activepieces)** · ⭐ 26.2k · TypeScript  
+- **[activepieces/activepieces](https://github.com/activepieces/activepieces)** · ⭐ 26.3k · TypeScript  
   開源的 Zapier 替代品，內建約 400 個 MCP server。  
   👤 **適合**：想要開源自動化平台的人
 - **[agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat)** · ⭐ 2.4k · TypeScript · AGPL-3.0  
@@ -326,10 +326,10 @@
 - **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** · ⭐ 99.5k · MIT  
   最大的 MCP server 清單（英文）。  
   👤 **適合**：想找特定 MCP 工具的人
-- **[hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** · ⭐ 60.5k · Python  
+- **[hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** · ⭐ 60.6k · Python  
   精選的 Claude Code 資源清單：指令、工作流程、外掛等。  
   👤 **適合**：Claude Code 使用者
-- **[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** · ⭐ 50.4k · Python · Apache-2.0  
+- **[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** · ⭐ 50.5k · Python · Apache-2.0  
   Anthropic 官方維護的 Claude Code 外掛目錄。  
   👤 **適合**：Claude Code 使用者
 - **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)** · ⭐ 38.0k · MIT  
@@ -341,16 +341,16 @@
 - **[Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill)** · ⭐ 2.2k · Python · MIT  
   讓程式 Agent 寫腳本、錄旁白、從 Wikimedia Commons 找公有領域圖片並記錄授權，再用 Python 程式碼逐格畫出一鏡到底的解說影片。  
   👤 **適合**：想用 Agent 做紀錄片風格短片或產品介紹影片的人　⚠️ 需要 Python、ffmpeg；最終配音可接任何 TTS 或真人錄音
-- **[JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation)** · ⭐ 1.7k · TypeScript · MIT  
+- **[JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation)** · ⭐ 1.8k · TypeScript · MIT  
   一個 Claude Skill 加上小型 TypeScript 函式庫，讓 Agent 用 SVG 做出會走路、會互動、有日夜變化的線稿風格動畫元件，也能逐格輸出成影片。  
   👤 **適合**：想在網頁加手繪風動畫插圖、或用 Agent 做動態視覺的前端開發者
 - **[Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer)** · ⭐ 1.4k · Python · MIT  
   改寫文字的 Agent Skill，先刪掉常見的 AI 寫作痕跡，再依航太維修手冊用的簡化技術英文（ASD-STE100）規則把句子改短、改主動語態，事實不增不減。  
   👤 **適合**：常要讀或改 AI 產出的英文文件、想讓內容更好讀的人　⚠️ 只針對英文
-- **[bookleme/bookleme](https://github.com/bookleme/bookleme)** · ⭐ 868 · Python · MIT  
+- **[bookleme/bookleme](https://github.com/bookleme/bookleme)** · ⭐ 892 · Python · MIT  
   把一本書（PDF、EPUB、DOCX 等）轉成可安裝的 Agent Skill，可以是能查詢的知識包，也可以是照書中流程一問一答的教練，並逐字檢查引文是否真的出自原文。  
   👤 **適合**：想把書裡的方法論變成 Agent 能照著做的流程的人　⚠️ 仍在早期開發，部分體裁尚未實作；用第三方書籍產生的 Skill 預設不公開，散布前要自行確認著作權
-- **[op7418/guizang-game-skill](https://github.com/op7418/guizang-game-skill)** · ⭐ 651 · JavaScript · AGPL-3.0  
+- **[op7418/guizang-game-skill](https://github.com/op7418/guizang-game-skill)** · ⭐ 671 · JavaScript · AGPL-3.0  
   讓 Claude Code、Codex 等 Agent 照一套實際走過的流程，從規劃、美術素材、動作手感到打包，做出能在瀏覽器玩的 3D 動作遊戲。  
   👤 **適合**：想用 Agent 做網頁遊戲原型、但沒有遊戲開發經驗的人　⚠️ AGPL-3.0 授權；搭配 Tripo、即夢等素材生成服務效果較好，這些服務可能要付費；README 以簡體中文為主
 - **[erkamyaman/unslopovich](https://github.com/erkamyaman/unslopovich)** · ⭐ 284 · JavaScript · MIT  
